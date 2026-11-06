@@ -1,0 +1,1 @@
+{"latency_s": 1.5064696000190452, "tokens_in": 13730, "tokens_out": 91, "text": "{\n  \"issues\": [\n    {\n      \"problem\": \"c\",\n      \"column\": \"resolution_action_updated_date\",\n      \"reason\": \"Date format switch partway through a batch. Some dates are 'YYYY-MM-DDThh:mm:ss.000' and others are 'YYYY-MM-DDThh:mm:ss'.\"\n    }\n  ]\n}"}

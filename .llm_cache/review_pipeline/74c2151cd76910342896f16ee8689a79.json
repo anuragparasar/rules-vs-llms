@@ -1,0 +1,1 @@
+{"latency_s": 1.5837326999753714, "tokens_in": 1704, "tokens_out": 49, "text": "{\"findings\": [{\"row_id\": 4894, \"problem\": \"l\", \"evidence\": \"Complainant Fatima Chen was not home.\", \"reason\": \"Personal data (name) found in the resolution description.\"}]}"}

@@ -1,0 +1,483 @@
+{
+ "rows": 3224723,
+ "findings": [
+  {
+   "key": "closed_before_created",
+   "title": "closed_date earlier than created_date",
+   "count": 4313,
+   "pct": 0.134,
+   "examples": [
+    {
+     "unique_key": "56426495",
+     "created_date": "2023-01-03T09:34:00.000",
+     "closed_date": "2022-12-30T09:34:00.000"
+    },
+    {
+     "unique_key": "56426498",
+     "created_date": "2023-01-03T09:37:00.000",
+     "closed_date": "2022-12-30T09:37:00.000"
+    },
+    {
+     "unique_key": "56426894",
+     "created_date": "2023-01-03T09:42:00.000",
+     "closed_date": "2022-12-30T09:42:00.000"
+    }
+   ]
+  },
+  {
+   "key": "closed_equals_created",
+   "title": "closed_date exactly equal to created_date (instant closure)",
+   "count": 62611,
+   "pct": 1.942,
+   "examples": [
+    {
+     "unique_key": "56412696",
+     "agency": "DOHMH",
+     "created_date": "2023-01-01T22:26:23.000",
+     "closed_date": "2023-01-01T22:26:23.000"
+    },
+    {
+     "unique_key": "56412810",
+     "agency": "DOHMH",
+     "created_date": "2023-01-01T13:58:07.000",
+     "closed_date": "2023-01-01T13:58:07.000"
+    },
+    {
+     "unique_key": "56413014",
+     "agency": "DOHMH",
+     "created_date": "2023-01-01T13:52:36.000",
+     "closed_date": "2023-01-01T13:52:36.000"
+    }
+   ]
+  },
+  {
+   "key": "created_midnight",
+   "title": "created_date at exactly 00:00:00.000 (time component missing)",
+   "count": 2439,
+   "pct": 0.076,
+   "examples": [
+    {
+     "unique_key": "56416396",
+     "agency": "DOHMH",
+     "created_date": "2023-01-01T00:00:00.000"
+    },
+    {
+     "unique_key": "56422754",
+     "agency": "DSNY",
+     "created_date": "2023-01-03T00:00:00.000"
+    },
+    {
+     "unique_key": "56425635",
+     "agency": "DOHMH",
+     "created_date": "2023-01-02T00:00:00.000"
+    }
+   ]
+  },
+  {
+   "key": "closed_far_future",
+   "title": "closed_date after 2026-12-31",
+   "count": 0,
+   "pct": 0.0,
+   "examples": []
+  },
+  {
+   "key": "closed_status_no_date",
+   "title": "status 'Closed' but closed_date null",
+   "count": 20251,
+   "pct": 0.628,
+   "examples": [
+    {
+     "unique_key": "56686328",
+     "status": "Closed",
+     "closed_date": null
+    },
+    {
+     "unique_key": "57041474",
+     "status": "Closed",
+     "closed_date": null
+    },
+    {
+     "unique_key": "57151736",
+     "status": "Closed",
+     "closed_date": null
+    }
+   ]
+  },
+  {
+   "key": "open_status_with_date",
+   "title": "status not 'Closed' but closed_date present",
+   "count": 6875,
+   "pct": 0.213,
+   "examples": [
+    {
+     "unique_key": "56420192",
+     "status": "Open",
+     "closed_date": "2023-01-02T18:03:44.000"
+    },
+    {
+     "unique_key": "56421800",
+     "status": "Unspecified",
+     "closed_date": "2023-01-12T14:34:53.000"
+    },
+    {
+     "unique_key": "56426495",
+     "status": "Pending",
+     "closed_date": "2022-12-30T09:34:00.000"
+    }
+   ]
+  },
+  {
+   "key": "due_before_created",
+   "title": "due_date earlier than created_date",
+   "count": 0,
+   "pct": 0.0,
+   "examples": []
+  },
+  {
+   "key": "resolution_update_before_created",
+   "title": "resolution_action_updated_date earlier than created_date",
+   "count": 72731,
+   "pct": 2.255,
+   "examples": [
+    {
+     "unique_key": "56413194",
+     "created_date": "2023-01-01T00:16:58.000",
+     "resolution_action_updated_date": "2023-01-01T00:00:00.000"
+    },
+    {
+     "unique_key": "56413292",
+     "created_date": "2023-01-01T12:15:00.000",
+     "resolution_action_updated_date": "2023-01-01T12:00:00.000"
+    },
+    {
+     "unique_key": "56413889",
+     "created_date": "2023-01-01T00:16:58.000",
+     "resolution_action_updated_date": "2023-01-01T00:00:00.000"
+    }
+   ]
+  },
+  {
+   "key": "latlon_missing",
+   "title": "latitude/longitude null",
+   "count": 48579,
+   "pct": 1.506,
+   "examples": [
+    {
+     "unique_key": "56408061",
+     "agency": "DOT",
+     "incident_address": null,
+     "latitude": null
+    },
+    {
+     "unique_key": "56412433",
+     "agency": "DOT",
+     "incident_address": null,
+     "latitude": null
+    },
+    {
+     "unique_key": "56412494",
+     "agency": "NYPD",
+     "incident_address": "FOSTER AVENUE",
+     "latitude": null
+    }
+   ]
+  },
+  {
+   "key": "latlon_outside_nyc",
+   "title": "lat/lon present but outside the NYC bounding box",
+   "count": 0,
+   "pct": 0.0,
+   "examples": []
+  },
+  {
+   "key": "latlon_swapped_like",
+   "title": "latitude looks like a longitude (swapped)",
+   "count": 0,
+   "pct": 0.0,
+   "examples": []
+  },
+  {
+   "key": "zip_missing",
+   "title": "incident_zip null",
+   "count": 38520,
+   "pct": 1.195,
+   "examples": [
+    {
+     "unique_key": "56408061",
+     "agency": "DOT",
+     "complaint_type": "Traffic Signal Condition",
+     "incident_address": null
+    },
+    {
+     "unique_key": "56412433",
+     "agency": "DOT",
+     "complaint_type": "Traffic Signal Condition",
+     "incident_address": null
+    },
+    {
+     "unique_key": "56412512",
+     "agency": "NYPD",
+     "complaint_type": "Traffic",
+     "incident_address": null
+    }
+   ]
+  },
+  {
+   "key": "zip_bad_format",
+   "title": "incident_zip not a 5-digit code",
+   "count": 3,
+   "pct": 0.0,
+   "examples": [
+    {
+     "unique_key": "56867722",
+     "incident_zip": "N/A",
+     "borough": "Unspecified"
+    },
+    {
+     "unique_key": "57046995",
+     "incident_zip": "na",
+     "borough": "Unspecified"
+    },
+    {
+     "unique_key": "58960408",
+     "incident_zip": "NA",
+     "borough": "Unspecified"
+    }
+   ]
+  },
+  {
+   "key": "borough_unspecified",
+   "title": "borough not one of the five boroughs",
+   "count": 5994,
+   "pct": 0.186,
+   "examples": [
+    {
+     "unique_key": "56414169",
+     "borough": "Unspecified",
+     "incident_zip": null
+    },
+    {
+     "unique_key": "56416657",
+     "borough": "Unspecified",
+     "incident_zip": null
+    },
+    {
+     "unique_key": "56419618",
+     "borough": "Unspecified",
+     "incident_zip": null
+    }
+   ]
+  },
+  {
+   "key": "descriptor_missing",
+   "title": "descriptor null while complaint_type present",
+   "count": 39318,
+   "pct": 1.219,
+   "examples": [
+    {
+     "unique_key": "56412729",
+     "complaint_type": "Homeless Person Assistance",
+     "descriptor": null
+    },
+    {
+     "unique_key": "56412763",
+     "complaint_type": "Homeless Person Assistance",
+     "descriptor": null
+    },
+    {
+     "unique_key": "56413019",
+     "complaint_type": "Homeless Person Assistance",
+     "descriptor": null
+    }
+   ]
+  },
+  {
+   "key": "closed_no_resolution",
+   "title": "status 'Closed' with no resolution_description",
+   "count": 20475,
+   "pct": 0.635,
+   "examples": [
+    {
+     "unique_key": "56412534",
+     "agency": "DSNY",
+     "status": "Closed"
+    },
+    {
+     "unique_key": "56419021",
+     "agency": "TLC",
+     "status": "Closed"
+    },
+    {
+     "unique_key": "56421744",
+     "agency": "DSNY",
+     "status": "Closed"
+    }
+   ]
+  },
+  {
+   "key": "phone_in_resolution",
+   "title": "phone-number pattern inside resolution_description",
+   "count": 108678,
+   "pct": 3.37,
+   "examples": [
+    {
+     "unique_key": "56412539",
+     "resolution_description": "The Department of Buildings reviewed this complaint and closed it. If the problem still exists, please call 311 and file a new complaint. If you are outside of "
+    },
+    {
+     "unique_key": "56412602",
+     "resolution_description": "The Department of Environmental Protection (DEP) didn't observe a violation of the NYC Air or Noise Code at the time of inspection and couldn't issue a summons."
+    },
+    {
+     "unique_key": "56412618",
+     "resolution_description": "The Department of Buildings reviewed this complaint and closed it. If the problem still exists, please call 311 and file a new complaint. If you are outside of "
+    }
+   ]
+  },
+  {
+   "key": "email_in_resolution",
+   "title": "email pattern inside resolution_description",
+   "count": 4621,
+   "pct": 0.143,
+   "examples": [
+    {
+     "unique_key": "56414270",
+     "resolution_description": "The NYC Health Department has responded to your service request. For inspection results, please call (212) 676-1600 or email infobfscs@health.nyc.gov to request"
+    },
+    {
+     "unique_key": "56418215",
+     "resolution_description": "The NYC Health Department has responded to your service request. For inspection results, please call (212) 676-1600 or email infobfscs@health.nyc.gov to request"
+    },
+    {
+     "unique_key": "56420678",
+     "resolution_description": "The NYC Health Department has responded to your service request. For inspection results, please call (212) 676-1600 or email infobfscs@health.nyc.gov to request"
+    }
+   ]
+  }
+ ],
+ "duplicate_unique_keys": 0,
+ "rows_identical_except_unique_key": 20111,
+ "zip_borough_inconsistent_rows": 1614,
+ "zip_borough_examples": [
+  {
+   "incident_zip": "10463",
+   "dominant": "BRONX",
+   "others": {
+    "MANHATTAN": 1584
+   }
+  },
+  {
+   "incident_zip": "11208",
+   "dominant": "BROOKLYN",
+   "others": {
+    "QUEENS": 4
+   }
+  },
+  {
+   "incident_zip": "11237",
+   "dominant": "BROOKLYN",
+   "others": {
+    "QUEENS": 4
+   }
+  }
+ ],
+ "complaint_descriptor_pairs_seen_once": 84,
+ "complaint_type_case_or_space_variants": {
+  "water leak": [
+   "WATER LEAK",
+   "Water Leak"
+  ],
+  "unsanitary condition": [
+   "UNSANITARY CONDITION",
+   "Unsanitary Condition"
+  ],
+  "heat/hot water": [
+   "HEAT/HOT WATER",
+   "Heat/Hot Water"
+  ],
+  "plumbing": [
+   "PLUMBING",
+   "Plumbing"
+  ],
+  "paint/plaster": [
+   "PAINT/PLASTER",
+   "Paint/Plaster"
+  ],
+  "appliance": [
+   "APPLIANCE",
+   "Appliance"
+  ],
+  "elevator": [
+   "ELEVATOR",
+   "Elevator"
+  ],
+  "electric": [
+   "ELECTRIC",
+   "Electric"
+  ],
+  "general": [
+   "GENERAL",
+   "General"
+  ],
+  "door/window": [
+   "DOOR/WINDOW",
+   "Door/Window"
+  ],
+  "flooring/stairs": [
+   "FLOORING/STAIRS",
+   "Flooring/Stairs"
+  ],
+  "safety": [
+   "SAFETY",
+   "Safety"
+  ],
+  "outside building": [
+   "OUTSIDE BUILDING",
+   "Outside Building"
+  ]
+ },
+ "agency_codes_with_multiple_names": {},
+ "status_distribution": {
+  "Closed": 3176212,
+  "In Progress": 38323,
+  "Pending": 4803,
+  "Open": 2068,
+  "Assigned": 1451,
+  "Unspecified": 1414,
+  "Started": 452
+ },
+ "null_pct": {
+  "unique_key": 0.0,
+  "created_date": 0.0,
+  "closed_date": 1.92,
+  "agency": 0.0,
+  "agency_name": 0.0,
+  "complaint_type": 0.0,
+  "descriptor": 1.22,
+  "location_type": 11.89,
+  "incident_zip": 1.19,
+  "incident_address": 3.83,
+  "street_name": 3.83,
+  "city": 5.08,
+  "status": 0.0,
+  "due_date": 99.61,
+  "resolution_description": 1.43,
+  "resolution_action_updated_date": 0.7,
+  "community_board": 0.0,
+  "borough": 0.0,
+  "open_data_channel_type": 0.0,
+  "latitude": 1.51,
+  "longitude": 1.51
+ },
+ "placeholder_pct": {
+  "descriptor": 1.82,
+  "location_type": 0.02,
+  "incident_zip": 0.0,
+  "street_name": 0.0,
+  "city": 0.0,
+  "status": 0.04,
+  "resolution_description": 0.4,
+  "borough": 0.19,
+  "open_data_channel_type": 7.86
+ }
+}

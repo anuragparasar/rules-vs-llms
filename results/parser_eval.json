@@ -1,0 +1,604 @@
+{
+ "n": 50,
+ "complete_cases": 28,
+ "complete_rupee_exact": 27,
+ "complete_over_asked": 1,
+ "clarify_cases": 22,
+ "clarify_asked_expected": 22,
+ "clarify_guessed_instead": 0,
+ "determinism": [
+  {
+   "id": "NL01",
+   "distinct_outputs_in_10_runs": 1
+  },
+  {
+   "id": "NL02",
+   "distinct_outputs_in_10_runs": 1
+  },
+  {
+   "id": "NL03",
+   "distinct_outputs_in_10_runs": 1
+  },
+  {
+   "id": "NL04",
+   "distinct_outputs_in_10_runs": 1
+  },
+  {
+   "id": "NL05",
+   "distinct_outputs_in_10_runs": 1
+  }
+ ],
+ "latency_first_turn_p50_s": 0.07,
+ "llm_extract": {
+  "calls": 50,
+  "latency_p50_s": 2.36,
+  "latency_p95_s": 3.31,
+  "avg_tokens_in": 1469,
+  "avg_tokens_out": 385,
+  "cost_per_1000_usd": 1.403
+ },
+ "rows": [
+  {
+   "id": "NL01",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL02",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL03",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL04",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL05",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL06",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL07",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL08",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL09",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL10",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL11",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL12",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL13",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL14",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL15",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL16",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL17",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL18",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL19",
+   "kind": "complete",
+   "status": "need_info",
+   "asked": [
+    "unquantified:term insurance"
+   ],
+   "field_errors": {
+    "age": [
+     null,
+     42
+    ],
+    "gross_salary": [
+     null,
+     2750000
+    ],
+    "deduction_80c": [
+     null,
+     150000
+    ]
+   },
+   "over_asked": true,
+   "tax_exact": false,
+   "pass": false
+  },
+  {
+   "id": "NL20",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL21",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL22",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL23",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL24",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL25",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL26",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "gross_salary"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL27",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "ctc"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL28",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "hra_received"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL29",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "basic_salary"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL30",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "home_loan_interest"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL31",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "parents_senior"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL32",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "contradiction:i'm 26",
+    "contradiction:i'm 62 years old"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL33",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "out_of_scope"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL34",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "out_of_scope"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL35",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "unquantified:lic premium"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL36",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "age"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL37",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "age"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL38",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "age"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL39",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL40",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "gross_salary",
+    "contradiction:my salary is 12 lakh",
+    "contradiction:15 lakh"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL41",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "out_of_scope"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL42",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL43",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "metro_city"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL44",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "hra_received"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL45",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "age"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL46",
+   "kind": "complete",
+   "status": "done",
+   "asked": [],
+   "field_errors": {},
+   "over_asked": false,
+   "tax_exact": true,
+   "pass": true
+  },
+  {
+   "id": "NL47",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "spouse_senior"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL48",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "gross_salary"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL49",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "out_of_scope"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  },
+  {
+   "id": "NL50",
+   "kind": "clarify",
+   "status": "need_info",
+   "asked": [
+    "age"
+   ],
+   "asked_any": true,
+   "asked_expected": true,
+   "guessed": false,
+   "pass": true
+  }
+ ]
+}

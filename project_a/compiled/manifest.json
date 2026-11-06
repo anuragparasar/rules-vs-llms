@@ -1,0 +1,26 @@
+{
+ "2024-25": {
+  "sha256": "a2184ac0b5c4f15df3d234cec08dd9ca4a88881a9d18be55fbe711a007b0b4e9",
+  "reviewed": true,
+  "generated_on": "2026-11-06",
+  "compile_cost_usd": 0.04498,
+  "compile_latency_s": 66.4,
+  "static_check": "pass",
+  "reviewer": "Anurag (assisted by Claude)",
+  "review_notes": "Compile #2 (after adding STEP/s.17(1) clause IDs to rule text). 224/224 on first run. Read in full: logic correct. Notes: (1) latent - tax at surcharge threshold ignores 87A (harmless: thresholds >= 50L); (2) slab tax and surcharge lines cite STEP-4/STEP-6 rather than SLAB-*/SURCHARGE-* (weaker traceability); (3) line-item display truncates paise with int(), totals unaffected. Compile #1 had surcharge bands shifted one band (41/224 wrong, silent) - kept in fy2024_25.compile1_*.txt.",
+  "reviewed_on": "2026-11-06",
+  "suite_pass": "224/224"
+ },
+ "2025-26": {
+  "sha256": "814fbeb971a969765d23eecfc75346071cbff17a27a932f77a1c837581c5b5c5",
+  "reviewed": true,
+  "generated_on": "2026-11-06",
+  "compile_cost_usd": 0.05706,
+  "compile_latency_s": 83.0,
+  "static_check": "pass",
+  "reviewer": "Anurag (assisted by Claude)",
+  "review_notes": "Recompiled whole module for Finance Act 2025. First run 167/220. Two SILENT regressions in UNCHANGED law: (1) _round_to_nearest_ten used amount.quantize(D('10')) which rounds to the rupee, not to Rs 10 (breaks s.288A/B and the old-regime 87A cliff); (2) surcharge marginal relief ignored the lower band's surcharge at the threshold (under-collects above 1 Cr). Both fixed by hand (marked REVIEW FIX); raw output in fy2025_26.as_generated.txt. New slabs and 87A (12L/60k + marginal relief) were correct as generated.",
+  "reviewed_on": "2026-11-06",
+  "suite_pass": "220/220"
+ }
+}

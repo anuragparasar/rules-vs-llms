@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+results_*.log
+results_*.txt
+fetch.log
+project_b/data/raw/
+project_b/data/reference.pkl
+*.log
+# .llm_cache/ is committed on purpose: run_all.py reproduces LLM numbers without re-billing.

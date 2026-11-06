@@ -1,0 +1,69 @@
+{
+ "mode": "confirm",
+ "plan": {
+  "a": "rule",
+  "b": "rule",
+  "c": "rule",
+  "d": "rule",
+  "e": "rule",
+  "h": "rule",
+  "i": "rule",
+  "f": "rule",
+  "j": "rule",
+  "g": "stat",
+  "k": "stat",
+  "l": "stat"
+ },
+ "llm_confirm": [
+  "j"
+ ],
+ "row_rate_per_problem": 0.005,
+ "corrupted_batches": 12,
+ "clean_batches": 12,
+ "rows_processed": 119683,
+ "detection": {
+  "a": 1.0,
+  "b": 1.0,
+  "c": 1.0,
+  "d": 0.8333,
+  "e": 1.0,
+  "f": 0.9444,
+  "g": 1.0,
+  "h": 0.9653,
+  "i": 1.0,
+  "j": 0.6692,
+  "k": 0.813,
+  "l": 0.9962
+ },
+ "batches_quarantined": "5/12",
+ "row_detection_in_published_batches": {
+  "d": 1.0,
+  "e": 1.0,
+  "f": 0.994,
+  "h": 1.0,
+  "i": 1.0,
+  "j": 0.6444,
+  "k": 0.7913,
+  "l": 0.9935
+ },
+ "clean_batches_with_alert": {
+  "a": 0,
+  "b": 0,
+  "c": 0,
+  "d": 0,
+  "e": 0,
+  "f": 12,
+  "g": 9,
+  "h": 0,
+  "i": 0,
+  "j": 0,
+  "k": 11,
+  "l": 10
+ },
+ "false_alarm_row_rate_clean": 0.00774,
+ "llm_rows_reviewed": 1010,
+ "llm_share_of_rows": 0.00844,
+ "llm_cost_usd": 0.17,
+ "cost_per_m_rows_usd": 1.42,
+ "local_rows_per_s": 52490
+}

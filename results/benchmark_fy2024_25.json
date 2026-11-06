@@ -1,0 +1,610 @@
+{
+ "fy": "2024-25",
+ "a_rules": {
+  "impl": "a_rules",
+  "n": 224,
+  "rupee_exact": 224,
+  "accuracy_pct": 100.0,
+  "deterministic": true,
+  "max_distinct_outputs_in_10_runs": 1,
+  "latency_p50_ms": 0.047,
+  "latency_p95_ms": 0.077,
+  "cost_per_1000_usd": 0.0,
+  "traceable_pct": 100.0,
+  "fails": []
+ },
+ "c_compiled": {
+  "impl": "c_compiled",
+  "n": 224,
+  "rupee_exact": 224,
+  "accuracy_pct": 100.0,
+  "deterministic": true,
+  "max_distinct_outputs_in_10_runs": 1,
+  "latency_p50_ms": 0.024,
+  "latency_p95_ms": 0.037,
+  "cost_per_1000_usd": 0.0,
+  "traceable_pct": 100.0,
+  "fails": [],
+  "one_time_compile_cost_usd": 0.04498
+ },
+ "b_llm_runtime": {
+  "impl": "b_llm_runtime",
+  "model": "gemini-2.5-flash",
+  "n": 224,
+  "rupee_exact": 191,
+  "accuracy_pct": 85.27,
+  "errors": 0,
+  "wrong_silent_guard_passed": 28,
+  "wrong_flagged_by_guard": 5,
+  "deterministic": false,
+  "determinism": [
+   {
+    "id": "2024-25-001",
+    "distinct": 1,
+    "correct_of_10": 10
+   },
+   {
+    "id": "2024-25-045",
+    "distinct": 1,
+    "correct_of_10": 10
+   },
+   {
+    "id": "2024-25-089",
+    "distinct": 1,
+    "correct_of_10": 10
+   },
+   {
+    "id": "2024-25-133",
+    "distinct": 6,
+    "correct_of_10": 5
+   },
+   {
+    "id": "2024-25-177",
+    "distinct": 1,
+    "correct_of_10": 10
+   }
+  ],
+  "latency_p50_ms": 18828,
+  "latency_p95_ms": 34573,
+  "cost_per_1000_usd": 14.5361,
+  "avg_tokens_in": 2513,
+  "avg_tokens_out": 5513,
+  "traceable_pct": 97.77,
+  "accuracy_by_tag": {
+   "age30": "14/15",
+   "age65": "13/15",
+   "age85": "7/10",
+   "age_boundary": "12/12",
+   "cap_80c": "4/4",
+   "cap_80ccd1b": "3/3",
+   "cap_80d": "8/10",
+   "cap_home_loan": "4/4",
+   "deductions_exceed_gti": "1/1",
+   "golden_hand_computed": "17/19",
+   "hra": "16/16",
+   "low_income": "7/7",
+   "mixed_profile": "12/12",
+   "mixed_profile_light": "12/12",
+   "new_slab_edge": "25/30",
+   "old_rebate_cliff": "6/6",
+   "old_slab_edge": "34/40",
+   "rebate_marginal_relief": "8/8",
+   "surcharge_edge": "22/40"
+  },
+  "fails": [
+   {
+    "id": "2024-25-010",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     59800,
+     1
+    ],
+    "exp": [
+     59800,
+     0
+    ],
+    "guard": [
+     "new: total not rounded per s.288B"
+    ]
+   },
+   {
+    "id": "2024-25-015",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     137280,
+     52000
+    ],
+    "exp": [
+     124800,
+     52000
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-019",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     187197,
+     83199
+    ],
+    "exp": [
+     187200,
+     83200
+    ],
+    "guard": [
+     "old: total not rounded per s.288B",
+     "new: total not rounded per s.288B"
+    ]
+   },
+   {
+    "id": "2024-25-025",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     291197,
+     145598
+    ],
+    "exp": [
+     280800,
+     145600
+    ],
+    "guard": [
+     "old: total not rounded per s.288B",
+     "new: total not rounded per s.288B"
+    ]
+   },
+   {
+    "id": "2024-25-028",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     308880,
+     145600
+    ],
+    "exp": [
+     280800,
+     145600
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-038",
+    "tags": [
+     "old_slab_edge",
+     "age30"
+    ],
+    "got": [
+     13000,
+     0
+    ],
+    "exp": [
+     0,
+     0
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-053",
+    "tags": [
+     "old_slab_edge",
+     "age65"
+    ],
+    "got": [
+     10400,
+     0
+    ],
+    "exp": [
+     0,
+     0
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-055",
+    "tags": [
+     "old_slab_edge",
+     "age65"
+    ],
+    "got": [
+     0,
+     0
+    ],
+    "exp": [
+     11440,
+     0
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-064",
+    "tags": [
+     "old_slab_edge",
+     "age85"
+    ],
+    "got": [
+     2,
+     0
+    ],
+    "exp": [
+     0,
+     0
+    ],
+    "guard": [
+     "old: total not rounded per s.288B"
+    ]
+   },
+   {
+    "id": "2024-25-066",
+    "tags": [
+     "old_slab_edge",
+     "age85"
+    ],
+    "got": [
+     103998,
+     49400
+    ],
+    "exp": [
+     104000,
+     49400
+    ],
+    "guard": [
+     "old: total not rounded per s.288B"
+    ]
+   },
+   {
+    "id": "2024-25-069",
+    "tags": [
+     "old_slab_edge",
+     "age85"
+    ],
+    "got": [
+     104010,
+     49400
+    ],
+    "exp": [
+     104000,
+     49400
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-100",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     1365840,
+     1229800
+    ],
+    "exp": [
+     1365010,
+     1229800
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-101",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     1513510,
+     1364790
+    ],
+    "exp": [
+     1401400,
+     1248000
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-102",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     1504930,
+     1232920
+    ],
+    "exp": [
+     1375400,
+     1232920
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-103",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     1544400,
+     1395680
+    ],
+    "exp": [
+     1495000,
+     1341600
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-111",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     3253900,
+     3080790
+    ],
+    "exp": [
+     3253900,
+     3087760
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-116",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     493350,
+     234720
+    ],
+    "exp": [
+     3722550,
+     3567070
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-117",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     6977750,
+     1961440
+    ],
+    "exp": [
+     6977750,
+     6805240
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-118",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     3722550,
+     6796270
+    ],
+    "exp": [
+     6951750,
+     6796270
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-122",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     3726140,
+     1956060
+    ],
+    "exp": [
+     6962150,
+     6799860
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-123",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     6996600,
+     6841120
+    ],
+    "exp": [
+     7081750,
+     6909240
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-124",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     7595250,
+     2039440
+    ],
+    "exp": [
+     7055750,
+     6883240
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-127",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     17283890,
+     19097000
+    ],
+    "exp": [
+     19282250,
+     19097000
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-128",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     21094450,
+     19087250
+    ],
+    "exp": [
+     19256250,
+     19087250
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-131",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     21119810,
+     19100900
+    ],
+    "exp": [
+     19292650,
+     19100900
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-133",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     19282250,
+     19136000
+    ],
+    "exp": [
+     19386250,
+     19136000
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-134",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     15850250,
+     13910000
+    ],
+    "exp": [
+     19360250,
+     19126250
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-135",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     13865280,
+     12515340
+    ],
+    "exp": [
+     20322250,
+     19487000
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-136",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     17685330,
+     14212250
+    ],
+    "exp": [
+     20296250,
+     19477250
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-150",
+    "tags": [
+     "cap_80d"
+    ],
+    "got": [
+     117000,
+     33800
+    ],
+    "exp": [
+     117000,
+     55900
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-152",
+    "tags": [
+     "cap_80d"
+    ],
+    "got": [
+     104000,
+     54600
+    ],
+    "exp": [
+     104000,
+     55900
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-G03",
+    "tags": [
+     "golden_hand_computed"
+    ],
+    "got": [
+     137280,
+     52000
+    ],
+    "exp": [
+     124800,
+     52000
+    ],
+    "guard": []
+   },
+   {
+    "id": "2024-25-G14",
+    "tags": [
+     "golden_hand_computed"
+    ],
+    "got": [
+     1513510,
+     1364790
+    ],
+    "exp": [
+     1401400,
+     1248000
+    ],
+    "guard": []
+   }
+  ]
+ }
+}

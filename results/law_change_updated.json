@@ -1,0 +1,119 @@
+{
+ "phase": "updated",
+ "fy": "2025-26",
+ "a": {
+  "impl": "a_rules",
+  "n": 220,
+  "correct": 220,
+  "loud_failures": 0,
+  "silent_wrong": 0,
+  "examples": []
+ },
+ "c": {
+  "impl": "c_compiled",
+  "n": 220,
+  "correct": 220,
+  "loud_failures": 0,
+  "silent_wrong": 0,
+  "examples": []
+ },
+ "b": {
+  "impl": "b_llm_runtime (rule text FY 2025-26)",
+  "n": 60,
+  "correct": 47,
+  "loud_failures": 3,
+  "silent_wrong": 10,
+  "wrong_answers_matching_old_law": 0,
+  "cost": {
+   "calls": 60,
+   "latency_p50_s": 19.67,
+   "latency_p95_s": 37.17,
+   "avg_tokens_in": 2554,
+   "avg_tokens_out": 5590,
+   "cost_per_1000_usd": 14.7404
+  },
+  "examples": [
+   {
+    "id": "2025-26-019",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     322397,
+     124799
+    ],
+    "exp": [
+     312000,
+     124800
+    ],
+    "guard": [
+     "old: total not rounded per s.288B",
+     "new: total not rounded per s.288B"
+    ]
+   },
+   {
+    "id": "2025-26-031",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     571997,
+     311998
+    ],
+    "exp": [
+     561600,
+     312000
+    ],
+    "guard": [
+     "old: total not rounded per s.288B",
+     "new: total not rounded per s.288B"
+    ]
+   },
+   {
+    "id": "2025-26-106",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     1510080,
+     1235520
+    ],
+    "exp": [
+     1391010,
+     1123210
+    ],
+    "guard": []
+   },
+   {
+    "id": "2025-26-109",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     1504930,
+     1118520
+    ],
+    "exp": [
+     1375400,
+     1118520
+    ],
+    "guard": []
+   },
+   {
+    "id": "2025-26-115",
+    "tags": [
+     "surcharge_edge"
+    ],
+    "got": [
+     3217500,
+     2874300
+    ],
+    "exp": [
+     3217500,
+     2942940
+    ],
+    "guard": []
+   }
+  ]
+ }
+}

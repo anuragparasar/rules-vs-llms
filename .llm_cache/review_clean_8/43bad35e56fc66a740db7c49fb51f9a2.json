@@ -1,0 +1,1 @@
+{"latency_s": 1.8307427000254393, "tokens_in": 13668, "tokens_out": 42, "text": "{\"issues\": [{\"problem\": \"k\", \"column\": \"status\", \"reason\": \"Row 492: status is 'Closed' but closed_date is null. This is contradictory.\"}]}"}

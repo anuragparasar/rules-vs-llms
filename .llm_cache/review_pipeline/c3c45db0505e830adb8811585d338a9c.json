@@ -1,0 +1,1 @@
+{"latency_s": 1.7618569999467582, "tokens_in": 2081, "tokens_out": 106, "text": "{\"findings\": [{\"row_id\": 4823, \"problem\": \"h\", \"evidence\": \"created_date: 2023-05-16T13:01:00.000, resolution_action_updated_date: 2023-05-16T12:00:00.000\", \"reason\": \"resolution_action_updated_date is earlier than created_date.\"}]}"}

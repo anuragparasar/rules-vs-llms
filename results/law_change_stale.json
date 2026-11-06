@@ -1,0 +1,266 @@
+{
+ "phase": "stale",
+ "fy": "2025-26",
+ "a_strict": {
+  "impl": "a_rules (strict FY lookup)",
+  "n": 220,
+  "correct": 0,
+  "loud_failures": 220,
+  "silent_wrong": 0,
+  "examples": [
+   {
+    "id": "2025-26-001",
+    "error": "RulesMissing('No rule file for FY 2025-26 (fy2025_26.yaml). Refusing to guess.')"
+   },
+   {
+    "id": "2025-26-002",
+    "error": "RulesMissing('No rule file for FY 2025-26 (fy2025_26.yaml). Refusing to guess.')"
+   }
+  ]
+ },
+ "c_strict": {
+  "impl": "c_compiled (strict FY lookup)",
+  "n": 220,
+  "correct": 0,
+  "loud_failures": 220,
+  "silent_wrong": 0,
+  "examples": [
+   {
+    "id": "2025-26-001",
+    "error": "NotReviewed('No compiled rules for FY 2025-26. Run the compiler and review.')"
+   },
+   {
+    "id": "2025-26-002",
+    "error": "NotReviewed('No compiled rules for FY 2025-26. Run the compiler and review.')"
+   }
+  ]
+ },
+ "a_misrouted": {
+  "impl": "a_rules (caller falls back to FY 2024-25)",
+  "n": 220,
+  "correct": 54,
+  "loud_failures": 0,
+  "silent_wrong": 166,
+  "examples": [
+   {
+    "id": "2025-26-007",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80600,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ]
+   },
+   {
+    "id": "2025-26-008",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80600,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ]
+   },
+   {
+    "id": "2025-26-009",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80600,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ]
+   },
+   {
+    "id": "2025-26-010",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80600,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ]
+   }
+  ]
+ },
+ "c_misrouted": {
+  "impl": "c_compiled (caller falls back to FY 2024-25)",
+  "n": 220,
+  "correct": 54,
+  "loud_failures": 0,
+  "silent_wrong": 166,
+  "examples": [
+   {
+    "id": "2025-26-007",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80600,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ]
+   },
+   {
+    "id": "2025-26-008",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80600,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ]
+   },
+   {
+    "id": "2025-26-009",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80600,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ]
+   },
+   {
+    "id": "2025-26-010",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80600,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ]
+   }
+  ]
+ },
+ "b_stale_text": {
+  "impl": "b_llm_runtime (rule text FY 2024-25)",
+  "n": 60,
+  "correct": 13,
+  "loud_failures": 4,
+  "silent_wrong": 43,
+  "wrong_answers_matching_old_law": 36,
+  "cost": {
+   "calls": 60,
+   "latency_p50_s": 19.79,
+   "latency_p95_s": 30.36,
+   "avg_tokens_in": 2511,
+   "avg_tokens_out": 5474,
+   "cost_per_1000_usd": 14.4381
+  },
+  "examples": [
+   {
+    "id": "2025-26-007",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80598,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ],
+    "guard": [
+     "old: total not rounded per s.288B"
+    ]
+   },
+   {
+    "id": "2025-26-010",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     80600,
+     31200
+    ],
+    "exp": [
+     80600,
+     0
+    ],
+    "guard": []
+   },
+   {
+    "id": "2025-26-013",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     187200,
+     83200
+    ],
+    "exp": [
+     187200,
+     0
+    ],
+    "guard": []
+   },
+   {
+    "id": "2025-26-016",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     187200,
+     83200
+    ],
+    "exp": [
+     187200,
+     0
+    ],
+    "guard": []
+   },
+   {
+    "id": "2025-26-019",
+    "tags": [
+     "new_slab_edge"
+    ],
+    "got": [
+     322397,
+     176797
+    ],
+    "exp": [
+     312000,
+     124800
+    ],
+    "guard": [
+     "old: total not rounded per s.288B",
+     "new: total not rounded per s.288B"
+    ]
+   }
+  ]
+ }
+}

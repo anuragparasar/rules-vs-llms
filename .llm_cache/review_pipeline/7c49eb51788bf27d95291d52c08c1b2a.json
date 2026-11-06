@@ -1,0 +1,1 @@
+{"latency_s": 1.2541776999132708, "tokens_in": 7613, "tokens_out": 92, "text": "{\n  \"findings\": [\n    {\n      \"row_id\": 3836,\n      \"problem\": \"i\",\n      \"evidence\": \"incident_zip: 10025, city: null, borough: MANHATTAN\",\n      \"reason\": \"ZIP code 10025 is in Manhattan, but the city field is null.\"\n    }\n  ]\n}"}

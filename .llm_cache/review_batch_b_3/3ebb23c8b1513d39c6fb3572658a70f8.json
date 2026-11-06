@@ -1,0 +1,1 @@
+{"latency_s": 1.2224421999417245, "tokens_in": 13969, "tokens_out": 60, "text": "{\n  \"issues\": [\n    {\n      \"problem\": \"b\",\n      \"column\": \"latitude\",\n      \"reason\": \"The 'latitude' column is expected to be a float64, but it contains string values.\"\n    }\n  ]\n}"}
